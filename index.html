@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meme Customizer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Impact:wght@400&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎭 Meme Customizer</h1>
+            <p>Create your own memes with custom text and styling!</p>
+        </header>
+
+        <main>
+            <div class="meme-editor">
+                <div class="controls-panel">
+                    <div class="upload-section">
+                        <h3>📁 Upload Image</h3>
+                        <p class="upload-hint">Default image loaded! Upload your own to customize.</p>
+                        <input type="file" id="imageInput" accept="image/*" class="file-input">
+                        <label for="imageInput" class="upload-btn">Choose Different Image</label>
+                    </div>
+
+                    <div class="text-controls">
+                        <h3>✏️ Text Controls</h3>
+                        
+                        <div class="text-section">
+                            <h4>Top Text</h4>
+                            <input type="text" id="topText" placeholder="Enter top text..." class="text-input">
+                            <div class="text-styling">
+                                <select id="topFont" class="font-select">
+                                    <option value="Impact">Impact</option>
+                                    <option value="Arial">Arial</option>
+                                    <option value="Comic Sans MS">Comic Sans MS</option>
+                                    <option value="Times New Roman">Times New Roman</option>
+                                </select>
+                                <input type="color" id="topColor" value="#ffffff" class="color-picker">
+                                <input type="range" id="topSize" min="20" max="80" value="40" class="size-slider">
+                                <span id="topSizeValue">40px</span>
+                            </div>
+                        </div>
+
+                        <div class="text-section">
+                            <h4>Bottom Text</h4>
+                            <input type="text" id="bottomText" placeholder="Enter bottom text..." class="text-input">
+                            <div class="text-styling">
+                                <select id="bottomFont" class="font-select">
+                                    <option value="Impact">Impact</option>
+                                    <option value="Arial">Arial</option>
+                                    <option value="Comic Sans MS">Comic Sans MS</option>
+                                    <option value="Times New Roman">Times New Roman</option>
+                                </select>
+                                <input type="color" id="bottomColor" value="#ffffff" class="color-picker">
+                                <input type="range" id="bottomSize" min="20" max="80" value="40" class="size-slider">
+                                <span id="bottomSizeValue">40px</span>
+                            </div>
+                        </div>
+
+                        <div class="text-effects">
+                            <h4>Text Effects</h4>
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="topOutline" checked>
+                                Top text outline
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="bottomOutline" checked>
+                                Bottom text outline
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="action-buttons">
+                        <button id="downloadBtn" class="download-btn" disabled>💾 Download Meme</button>
+                        <button id="resetBtn" class="reset-btn">🔄 Reset</button>
+                    </div>
+                </div>
+
+                <div class="meme-preview">
+                    <div class="preview-container">
+                        <div id="memeCanvas" class="meme-canvas">
+                            <div class="placeholder">
+                                <p>🎬 Loading default image...</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html> 
